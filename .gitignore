@@ -1,0 +1,19 @@
+# --- Security (NEVER UPLOAD THESE) ---
+secrets.h
+config.json
+*.pem
+*.key
+.env
+
+# --- Unity (Essential for later) ---
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# --- OS Junk ---
+.DS_Store
+Thumbs.db
